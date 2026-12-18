@@ -1,0 +1,32 @@
+# Пример настроек Jarvis. Скопируйте в config.toml в корне проекта.
+
+# Горячая клавиша удержания, например "ctrl+j".
+hotkey = "ctrl+j"
+
+# Часть имени микрофона; пусто = системный микрофон.
+microphone = ""
+
+# Голос Silero: aidar, baya, kseniya, eugene, xenia.
+voice = "eugene"
+
+# Говорить ответы вслух.
+speak = true
+
+# Модель распознавания GigaAM и квантование onnx-asr.
+stt_model = "gigaam-v4-e2e-rnnt"
+stt_quantization = "int8"
+
+# Папка для скриншотов; пусто = Pictures/Jarvis.
+screenshots_dir = ""
+
+# Агент для больших задач с кодом: auto (Claude Code, если установлен, иначе OpenCode), claude, opencode.
+code_agent = "auto"
+# Модель OpenCode Go для агента.
+code_model = "deepseek-v4.1-flash"
+# Режим разрешений Claude Code: auto, acceptEdits, default, plan, dontAsk.
+code_permission = "auto"
+
+# Псевдонимы программ: как говорите -> как называется в системе.
+[aliases]
+# "блокнот" = "Notepad"
+# "дискорд" = "Discord"

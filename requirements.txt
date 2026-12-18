@@ -1,0 +1,24 @@
+# torch ставится отдельно: pip install torch --index-url https://download.pytorch.org/whl/cpu
+onnx-asr[cpu,hub]==0.13.0
+sounddevice==0.5.6
+silero==0.5.5
+pycaw==20260927
+PySide6-Essentials==6.12.1
+winrt-runtime==4.2.1
+winrt-Windows.Media.Control==4!10.0.28000.3231
+winrt-Windows.Foundation==4!10.0.28000.3231
+winrt-Windows.Foundation.Collections==4!10.0.28000.3231
+winrt-Windows.Storage.Streams==4!10.0.28000.3231
+pillow
+numpy
+pytest
+anthropic==2.22.0
+httpx==0.29.0
+keyring==25.7.0
+playwright==1.66.0
+Send2Trash==2.2.0
+uiautomation==2.0.29
+psutil
+winrt-Windows.Media.Ocr==4!10.0.28000.3231
+winrt-Windows.Graphics.Imaging==4!10.0.28000.3231
+winrt-Windows.Globalization==4!10.0.28000.3231
